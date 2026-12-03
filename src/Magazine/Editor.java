@@ -34,6 +34,16 @@ public class Editor {
         return null;
     }
 
+    public News findNews(String thetitle) {
+        for (News news : noticesOfEditor) {
+            if (news.title.equals(thetitle)){
+                return news;
+            }
+        }
+        System.out.println("Any news find with this title");
+        return null;
+    }
+
 
     public void seeAllNews() {
         if (noticesOfEditor.isEmpty()) {
